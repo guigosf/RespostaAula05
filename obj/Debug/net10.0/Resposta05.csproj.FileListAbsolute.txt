@@ -1,0 +1,14 @@
+D:\guilherme\ds\Resposta05\bin\Debug\net10.0\Resposta05.exe
+D:\guilherme\ds\Resposta05\bin\Debug\net10.0\Resposta05.deps.json
+D:\guilherme\ds\Resposta05\bin\Debug\net10.0\Resposta05.runtimeconfig.json
+D:\guilherme\ds\Resposta05\bin\Debug\net10.0\Resposta05.dll
+D:\guilherme\ds\Resposta05\bin\Debug\net10.0\Resposta05.pdb
+D:\guilherme\ds\Resposta05\obj\Debug\net10.0\Resposta05.GeneratedMSBuildEditorConfig.editorconfig
+D:\guilherme\ds\Resposta05\obj\Debug\net10.0\Resposta05.AssemblyInfoInputs.cache
+D:\guilherme\ds\Resposta05\obj\Debug\net10.0\Resposta05.AssemblyInfo.cs
+D:\guilherme\ds\Resposta05\obj\Debug\net10.0\Resposta05.csproj.CoreCompileInputs.cache
+D:\guilherme\ds\Resposta05\obj\Debug\net10.0\Resposta05.dll
+D:\guilherme\ds\Resposta05\obj\Debug\net10.0\refint\Resposta05.dll
+D:\guilherme\ds\Resposta05\obj\Debug\net10.0\Resposta05.pdb
+D:\guilherme\ds\Resposta05\obj\Debug\net10.0\Resposta05.genruntimeconfig.cache
+D:\guilherme\ds\Resposta05\obj\Debug\net10.0\ref\Resposta05.dll
